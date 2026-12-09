@@ -22,8 +22,8 @@ test('subtracts zero and numeric strings', () => {
 });
 
 test('throws when an operand is not a number', () => {
-  assert.throws(() => subtract(1, 'a'), TypeError);
-  assert.throws(() => subtract(NaN 1), TypeError);
+  assert.throws(() => subtract(1, 'x'), TypeError);
+  assert.throws(() => subtract(NaN, 1), TypeError);
   assert.throws(() => subtract(1, Infinity), TypeError);
   assert.throws(() => subtract(1), TypeError);
 });
